@@ -1,0 +1,84 @@
+{
+  "retrieved_at": "2026-12-04T05:32:30Z",
+  "calendar_sources": [
+    "https://github.com/users/AshwinVibhuti-1509/contributions?from=2025-01-01&to=2025-12-31",
+    "https://github.com/users/AshwinVibhuti-1509/contributions?from=2026-01-01&to=2026-12-31"
+  ],
+  "projects": [
+    {
+      "repo": "fraud-first-aid",
+      "pinned": "da0b1d41b2c74142b6bad76b817cf78a45a92ffd",
+      "head": "da0b1d41b2c74142b6bad76b817cf78a45a92ffd",
+      "branch": "main",
+      "public": true,
+      "releases": {
+        "count": 0,
+        "latest": null
+      },
+      "pages": {
+        "/commits": 1,
+        "/issues": 1,
+        "/pulls": 1,
+        "/pulls/1/reviews": 1,
+        "/releases": 1
+      },
+      "failures": {}
+    },
+    {
+      "repo": "alibi-zero",
+      "pinned": "72ed69edb7add903c23905fdf5799b3a1e644c77",
+      "head": "72ed69edb7add903c23905fdf5799b3a1e644c77",
+      "branch": "main",
+      "public": true,
+      "releases": {
+        "count": 0,
+        "latest": null
+      },
+      "pages": {
+        "/commits": 1,
+        "/issues": 1,
+        "/pulls": 1,
+        "/releases": 1
+      },
+      "failures": {}
+    },
+    {
+      "repo": "Lumen-Leap",
+      "pinned": "1c3eb6ecb0cc1aa4c3223fc581817e14f6f8d34d",
+      "head": "1c3eb6ecb0cc1aa4c3223fc581817e14f6f8d34d",
+      "branch": "main",
+      "public": true,
+      "releases": {
+        "count": 0,
+        "latest": null
+      },
+      "pages": {
+        "/commits": 1,
+        "/issues": 1,
+        "/pulls": 1,
+        "/releases": 1
+      },
+      "failures": {}
+    },
+    {
+      "repo": "ghost-data-audit",
+      "pinned": "8dc4e628815d9c62272d7f9f528a355820b2823a",
+      "head": "8dc4e628815d9c62272d7f9f528a355820b2823a",
+      "branch": "main",
+      "public": true,
+      "releases": {
+        "count": 0,
+        "latest": null
+      },
+      "pages": {
+        "/commits": 1,
+        "/issues": 1,
+        "/pulls": 1,
+        "/releases": 1
+      },
+      "failures": {}
+    }
+  ],
+  "scope": "public REST calls without credentials; public calendar presentation may include restricted aggregates",
+  "snapshot_sha256": "8d0fe504140bc0767cba7fce9cdc3e8e220c65e7aae73ae78dfc70d96f3d7efe"
+}
